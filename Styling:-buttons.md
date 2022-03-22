@@ -4,8 +4,9 @@ Button types include:
 1. 36    
 > -normal buttons.
 --
-2. ripple
-3.sml   
+2. ripple  
+
+3. sml   
 
 Example: `<div class="bg-prim button-36 "> <p>Normal button With primary color</p> </div> `  
 
